@@ -1,9 +1,9 @@
 <div align="center">
   <h1 align="center">Hi, I'm Shushant Kamatar 👋</h1>
-  <h3 align="center">Machine Learning Engineer | Generative AI & MLOps Specialist</h3>
+  <h3 align="center">AI Engineer | Generative AI & MLOps Specialist</h3>
 
   <p align="center">
-    <b>Software Developer @ Lenovo</b> • <b>NASSCOM Certified Data Scientist</b> • <b>1.5+ Years Experience</b>
+    <b>Software Developer @ Lenovo</b> • <b>NASSCOM Certified Data Scientist</b> • <b>2+ Years Experience</b>
   </p>
   
   <p align="center">
@@ -20,11 +20,13 @@
 
 ### 🚀 **About Me**
 
-I am an **Machine Learning Engineer** who builds production-grade systems, not just Jupyter Notebooks. My expertise lies in bridging the gap between "Research AI" and "Reliable Production Systems" using robust engineering practices (Docker, Redis, Caching, Self-Healing Logic).
+AI Engineer building high-throughput, production-grade LLM systems.
+Unlike researchers who stop at the Jupyter Notebook, my focus is on the infrastructure layer: bridging the gap between raw model weights and low-latency, scalable production environments.
+I specialize in End-to-End AI Engineering—from optimizing GPU VRAM and managing KV Caches to deploying distributed inference clusters. I am methodology-agnostic, leveraging everything from standard scikit-learn models to quantized LLMs with continuous batching, prioritizing whichever architecture drives the highest throughput and business value.
 
 I specialize in **Generative AI**, **RAG (Retrieval-Augmented Generation)**, and **Backend Optimization**. I have a strong track record of building high-concurrency applications and scalable data pipelines in corporate environments.
 
-- 🔭 **Currently Building:** Autonomous Text-to-SQL Engines & Distributed Inference Gateways.
+- 🔭 **Currently Building:** Magure
 - 💡 **Core Competency:** Optimizing Python backends for high-concurrency AI workloads.
 - 🌱 **Learning:** Agentic Workflow Orchestration & Multi-Model Routing.
 
