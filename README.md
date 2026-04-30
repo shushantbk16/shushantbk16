@@ -3,7 +3,7 @@
   <h3 align="center">AI Engineer | Generative AI & MLOps Specialist</h3>
 
   <p align="center">
-    <b>Software Developer @ Lenovo</b> • <b>NASSCOM Certified Data Scientist</b> • <b>2+ Years Experience</b>
+    <b>Ex-SDE @ Lenovo</b> • <b>IISC Winter School Fellow</b> • <b>2+ Years Experience</b>
   </p>
   
   <p align="center">
