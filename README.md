@@ -34,8 +34,7 @@ I specialize in **Generative AI**, **RAG (Retrieval-Augmented Generation)**, **a
 
 ---
 
-### ⚡ Recent Work (last 6 months)
-*Built in private at Magure, so described at a high level.*
+### ⚡ Recent Work
 
 - **Agent tooling:** MCP servers that connect agents to enterprise document libraries and customer-support systems, with incremental sync, human-handover tools and multi-turn session continuity.
 - **Durable orchestration:** long-running document-case processing on **Temporal**, with idempotent retries, bounded failure detection and safe re-runs.
@@ -71,7 +70,9 @@ I specialize in **Generative AI**, **RAG (Retrieval-Augmented Generation)**, **a
 
 ### 📊 GitHub Analytics
 <div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=shushantbk16&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=shushantbk16&theme=radical&hide_border=true" alt="GitHub streak" />
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=shushantbk16&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" height="180" />
 </div>
 
 ---
