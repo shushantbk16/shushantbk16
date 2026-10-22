@@ -23,14 +23,13 @@
 
 ### 🚀 **About Me**
 
-AI Engineer building high-throughput, production-grade LLM systems.
-Unlike researchers who stop at the Jupyter Notebook, my focus is on the infrastructure layer: bridging the gap between raw model weights and low-latency, scalable production environments.
-I specialize in End-to-End AI Engineering—from optimizing GPU VRAM and managing KV Caches to deploying distributed inference clusters. I am methodology-agnostic, leveraging everything from standard scikit-learn models to quantized LLMs with continuous batching, prioritizing whichever architecture drives the highest throughput and business value.
+AI Engineer building production-grade LLM systems, from agent tooling to document-intelligence pipelines.
+I focus on the part after the demo works: durable orchestration, reliability under failure, security hardening and clear architecture decisions. I also care about the serving layer, including vLLM, quantization and cost/latency trade-offs.
 
-I specialize in **Generative AI**, **RAG (Retrieval-Augmented Generation)**, and **Backend Optimization**. I have a strong track record of building high-concurrency applications and scalable data pipelines in corporate environments.
+I specialize in **Generative AI**, **RAG (Retrieval-Augmented Generation)**, **agent workflows (MCP, Temporal, DSPy)** and **Backend Optimization**. Before Magure I built data pipelines and NLP dashboards at Lenovo, rolled out across 15 countries.
 
 - 🔭 **Currently Building:** Production AI agents and document-intelligence workflows for regulated industries @ Magure
-- 💡 **Core Competency:** Optimizing Python backends for high-concurrency AI workloads.
+- 💡 **Core Competency:** Making AI backends reliable, secure and observable in production.
 - 🌱 **Learning:** Agentic Workflow Orchestration, Evaluation & Multi-Model Routing.
 
 ---
