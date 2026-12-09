@@ -3,7 +3,7 @@
   <h3 align="center">AI Engineer | Generative AI & MLOps Specialist</h3>
 
   <p align="center">
-    <b>Ex-SDE @ Lenovo</b> • <b>IISC Winter School Fellow</b> • <b>2+ Years Experience</b>
+    <b>AI Engineer @ Magure</b> • <b>Ex-SDE @ Lenovo</b> • <b>IISC Winter School Fellow</b> • <b>2+ Years Experience</b>
   </p>
   
   <p align="center">
@@ -64,7 +64,7 @@ I specialize in **Generative AI**, **RAG (Retrieval-Augmented Generation)**, **a
 | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-121212?style=flat-square&logo=openai&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) | ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) |
 | ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black) | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
-| ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![DSPy](https://img.shields.io/badge/DSPy-black?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square) | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Temporal](https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white) | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square) ![DSPy](https://img.shields.io/badge/DSPy-black?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square) | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Temporal](https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white) | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
 
 ---
 
@@ -77,5 +77,5 @@ I specialize in **Generative AI**, **RAG (Retrieval-Augmented Generation)**, **a
 
 ---
 <div align="center">
-  <small><i>Architecting the future of AI, one microservice at a time.</i></small>
+  <small><i>Making AI backends reliable after the demo works.</i></small>
 </div>
