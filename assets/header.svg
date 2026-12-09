@@ -7,7 +7,7 @@
   </style>
   <defs><clipPath id="c"><rect class="type" x="30" y="40" height="30" width="520"/></clipPath></defs>
   <rect width="820" height="150" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <text x="30" y="34" font-size="12" fill="#8b949e">model_card.md</text>
+  <text x="30" y="34" font-size="12" fill="#8b949e">README.md</text>
   <g clip-path="url(#c)"><text x="30" y="64" font-size="22" fill="#e6edf3" font-weight="bold">$ whoami → Shushant Kamatar</text></g>
   <rect class="cursor" x="560" y="46" width="11" height="20" fill="#58a6ff"/>
   <text x="30" y="100" font-size="14" fill="#58a6ff">AI Engineer · LLM systems · RAG · agents · MLOps</text>

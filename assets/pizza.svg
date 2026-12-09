@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<rect width="820" height="380" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="38" font-size="15" fill="#e6edf3" font-weight="bold">THE CONTRIBUTION PIZZA</text>
+<text x="30" y="58" font-size="12" fill="#8b949e">every slice of the last 12 months</text>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#161b22" stroke-width="40"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#f78166" stroke-width="40" stroke-dasharray="500.37 534.07" stroke-dashoffset="-0.00" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#3fb950" stroke-width="40" stroke-dasharray="20.57 534.07" stroke-dashoffset="-502.37" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#58a6ff" stroke-width="40" stroke-dasharray="7.13 534.07" stroke-dashoffset="-524.95" transform="rotate(-90 180 195)"/>
+<text x="180" y="197" font-size="30" fill="#e6edf3" text-anchor="middle" font-weight="bold">1,112</text>
+<text x="180" y="217" font-size="11" fill="#8b949e" text-anchor="middle">contributions</text>
+<rect x="340" y="89" width="14" height="14" rx="3" fill="#f78166"/>
+<text x="364" y="100" font-size="13" fill="#e6edf3">Private repos</text>
+<text x="364" y="115" font-size="11" fill="#8b949e">94.1% · the secret kitchen</text>
+<text x="580" y="100" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">1,046</text>
+<rect x="340" y="123" width="14" height="14" rx="3" fill="#3fb950"/>
+<text x="364" y="134" font-size="13" fill="#e6edf3">Public commits</text>
+<text x="364" y="149" font-size="11" fill="#8b949e">4.2%</text>
+<text x="580" y="134" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">47</text>
+<rect x="340" y="157" width="14" height="14" rx="3" fill="#58a6ff"/>
+<text x="364" y="168" font-size="13" fill="#e6edf3">Repos created</text>
+<text x="364" y="183" font-size="11" fill="#8b949e">1.7%</text>
+<text x="580" y="168" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">19</text>
+<rect x="340" y="191" width="14" height="14" rx="3" fill="#d2a8ff"/>
+<text x="364" y="202" font-size="13" fill="#e6edf3">Pull requests</text>
+<text x="364" y="217" font-size="11" fill="#8b949e">0.0%</text>
+<text x="580" y="202" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">0</text>
+<rect x="340" y="225" width="14" height="14" rx="3" fill="#ffa657"/>
+<text x="364" y="236" font-size="13" fill="#e6edf3">Code reviews</text>
+<text x="364" y="251" font-size="11" fill="#8b949e">0.0%</text>
+<text x="580" y="236" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">0</text>
+<rect x="340" y="259" width="14" height="14" rx="3" fill="#e3b341"/>
+<text x="364" y="270" font-size="13" fill="#e6edf3">Issues</text>
+<text x="364" y="285" font-size="11" fill="#8b949e">0.0%</text>
+<text x="580" y="270" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">0</text>
+<text x="620" y="100" font-size="12" fill="#58a6ff">TOP PUBLIC TOPPINGS</text>
+<text x="620" y="128" font-size="12" fill="#e6edf3">Practice-Practice-Prac</text>
+<text x="790" y="128" font-size="12" fill="#8b949e" text-anchor="end">12</text>
+<rect x="620" y="135" width="170" height="6" rx="3" fill="#21262d"/>
+<rect x="620" y="135" width="170" height="6" rx="3" fill="#3fb950"/>
+<text x="620" y="172" font-size="12" fill="#e6edf3">shushantbk16</text>
+<text x="790" y="172" font-size="12" fill="#8b949e" text-anchor="end">7</text>
+<rect x="620" y="179" width="170" height="6" rx="3" fill="#21262d"/>
+<rect x="620" y="179" width="99" height="6" rx="3" fill="#3fb950"/>
+<text x="620" y="216" font-size="12" fill="#e6edf3">Portfolio</text>
+<text x="790" y="216" font-size="12" fill="#8b949e" text-anchor="end">6</text>
+<rect x="620" y="223" width="170" height="6" rx="3" fill="#21262d"/>
+<rect x="620" y="223" width="85" height="6" rx="3" fill="#3fb950"/>
+<text x="620" y="260" font-size="12" fill="#e6edf3">MLOps</text>
+<text x="790" y="260" font-size="12" fill="#8b949e" text-anchor="end">5</text>
+<rect x="620" y="267" width="170" height="6" rx="3" fill="#21262d"/>
+<rect x="620" y="267" width="71" height="6" rx="3" fill="#3fb950"/>
+<text x="620" y="304" font-size="12" fill="#e6edf3">DSA</text>
+<text x="790" y="304" font-size="12" fill="#8b949e" text-anchor="end">4</text>
+<rect x="620" y="311" width="170" height="6" rx="3" fill="#21262d"/>
+<rect x="620" y="311" width="57" height="6" rx="3" fill="#3fb950"/>
+</svg>
