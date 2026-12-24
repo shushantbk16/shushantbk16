@@ -3,28 +3,28 @@
 <text x="30" y="38" font-size="15" fill="#e6edf3" font-weight="bold">THE CONTRIBUTION PIZZA</text>
 <text x="30" y="58" font-size="12" fill="#8b949e">every slice of the last 12 months</text>
 <circle cx="180" cy="195" r="85" fill="none" stroke="#161b22" stroke-width="40"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#f78166" stroke-width="40" stroke-dasharray="500.98 534.07" stroke-dashoffset="-0.00" transform="rotate(-90 180 195)"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#3fb950" stroke-width="40" stroke-dasharray="18.87 534.07" stroke-dashoffset="-502.98" transform="rotate(-90 180 195)"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#58a6ff" stroke-width="40" stroke-dasharray="5.67 534.07" stroke-dashoffset="-523.85" transform="rotate(-90 180 195)"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#d2a8ff" stroke-width="40" stroke-dasharray="1.00 534.07" stroke-dashoffset="-531.52" transform="rotate(-90 180 195)"/>
-<text x="180" y="197" font-size="30" fill="#e6edf3" text-anchor="middle" font-weight="bold">1,254</text>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#f78166" stroke-width="40" stroke-dasharray="500.56 534.07" stroke-dashoffset="-0.00" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#3fb950" stroke-width="40" stroke-dasharray="19.01 534.07" stroke-dashoffset="-502.56" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#58a6ff" stroke-width="40" stroke-dasharray="5.56 534.07" stroke-dashoffset="-523.57" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#d2a8ff" stroke-width="40" stroke-dasharray="1.00 534.07" stroke-dashoffset="-531.13" transform="rotate(-90 180 195)"/>
+<text x="180" y="197" font-size="30" fill="#e6edf3" text-anchor="middle" font-weight="bold">1,271</text>
 <text x="180" y="217" font-size="11" fill="#8b949e" text-anchor="middle">contributions</text>
 <rect x="340" y="89" width="14" height="14" rx="3" fill="#f78166"/>
 <text x="364" y="100" font-size="13" fill="#e6edf3">Private repos</text>
-<text x="364" y="115" font-size="11" fill="#8b949e">94.2% · the secret kitchen</text>
-<text x="580" y="100" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">1,181</text>
+<text x="364" y="115" font-size="11" fill="#8b949e">94.1% · the secret kitchen</text>
+<text x="580" y="100" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">1,196</text>
 <rect x="340" y="123" width="14" height="14" rx="3" fill="#3fb950"/>
 <text x="364" y="134" font-size="13" fill="#e6edf3">Public commits</text>
 <text x="364" y="149" font-size="11" fill="#8b949e">3.9%</text>
-<text x="580" y="134" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">49</text>
+<text x="580" y="134" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">50</text>
 <rect x="340" y="157" width="14" height="14" rx="3" fill="#58a6ff"/>
 <text x="364" y="168" font-size="13" fill="#e6edf3">Repos created</text>
 <text x="364" y="183" font-size="11" fill="#8b949e">1.4%</text>
 <text x="580" y="168" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">18</text>
 <rect x="340" y="191" width="14" height="14" rx="3" fill="#d2a8ff"/>
 <text x="364" y="202" font-size="13" fill="#e6edf3">Pull requests</text>
-<text x="364" y="217" font-size="11" fill="#8b949e">0.5%</text>
-<text x="580" y="202" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">6</text>
+<text x="364" y="217" font-size="11" fill="#8b949e">0.6%</text>
+<text x="580" y="202" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">7</text>
 <rect x="340" y="225" width="14" height="14" rx="3" fill="#ffa657"/>
 <text x="364" y="236" font-size="13" fill="#e6edf3">Code reviews</text>
 <text x="364" y="251" font-size="11" fill="#8b949e">0.0%</text>
@@ -50,7 +50,7 @@
 <text x="790" y="260" font-size="12" fill="#8b949e" text-anchor="end">5</text>
 <rect x="620" y="267" width="170" height="6" rx="3" fill="#21262d"/>
 <rect x="620" y="267" width="71" height="6" rx="3" fill="#3fb950"/>
-<text x="620" y="304" font-size="12" fill="#e6edf3">DSA</text>
+<text x="620" y="304" font-size="12" fill="#e6edf3">magoneai-mcp</text>
 <text x="790" y="304" font-size="12" fill="#8b949e" text-anchor="end">4</text>
 <rect x="620" y="311" width="170" height="6" rx="3" fill="#21262d"/>
 <rect x="620" y="311" width="57" height="6" rx="3" fill="#3fb950"/>
