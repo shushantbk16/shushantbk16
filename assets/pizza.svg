@@ -3,28 +3,28 @@
 <text x="30" y="38" font-size="15" fill="#e6edf3" font-weight="bold">THE CONTRIBUTION PIZZA</text>
 <text x="30" y="58" font-size="12" fill="#8b949e">every slice of the last 12 months</text>
 <circle cx="180" cy="195" r="85" fill="none" stroke="#161b22" stroke-width="40"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#f78166" stroke-width="40" stroke-dasharray="496.49 534.07" stroke-dashoffset="-0.00" transform="rotate(-90 180 195)"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#3fb950" stroke-width="40" stroke-dasharray="21.17 534.07" stroke-dashoffset="-498.49" transform="rotate(-90 180 195)"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#58a6ff" stroke-width="40" stroke-dasharray="4.62 534.07" stroke-dashoffset="-521.66" transform="rotate(-90 180 195)"/>
-<circle cx="180" cy="195" r="85" fill="none" stroke="#d2a8ff" stroke-width="40" stroke-dasharray="3.79 534.07" stroke-dashoffset="-528.28" transform="rotate(-90 180 195)"/>
-<text x="180" y="197" font-size="30" fill="#e6edf3" text-anchor="middle" font-weight="bold">1,291</text>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#f78166" stroke-width="40" stroke-dasharray="495.72 534.07" stroke-dashoffset="-0.00" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#3fb950" stroke-width="40" stroke-dasharray="21.54 534.07" stroke-dashoffset="-497.72" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#58a6ff" stroke-width="40" stroke-dasharray="4.61 534.07" stroke-dashoffset="-521.27" transform="rotate(-90 180 195)"/>
+<circle cx="180" cy="195" r="85" fill="none" stroke="#d2a8ff" stroke-width="40" stroke-dasharray="4.20 534.07" stroke-dashoffset="-527.88" transform="rotate(-90 180 195)"/>
+<text x="180" y="197" font-size="30" fill="#e6edf3" text-anchor="middle" font-weight="bold">1,293</text>
 <text x="180" y="217" font-size="11" fill="#8b949e" text-anchor="middle">contributions</text>
 <rect x="340" y="89" width="14" height="14" rx="3" fill="#f78166"/>
 <text x="364" y="100" font-size="13" fill="#e6edf3">Private repos</text>
-<text x="364" y="115" font-size="11" fill="#8b949e">93.3% · the secret kitchen</text>
+<text x="364" y="115" font-size="11" fill="#8b949e">93.2% · the secret kitchen</text>
 <text x="580" y="100" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">1,205</text>
 <rect x="340" y="123" width="14" height="14" rx="3" fill="#3fb950"/>
 <text x="364" y="134" font-size="13" fill="#e6edf3">Public commits</text>
-<text x="364" y="149" font-size="11" fill="#8b949e">4.3%</text>
-<text x="580" y="134" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">56</text>
+<text x="364" y="149" font-size="11" fill="#8b949e">4.4%</text>
+<text x="580" y="134" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">57</text>
 <rect x="340" y="157" width="14" height="14" rx="3" fill="#58a6ff"/>
 <text x="364" y="168" font-size="13" fill="#e6edf3">Repos created</text>
 <text x="364" y="183" font-size="11" fill="#8b949e">1.2%</text>
 <text x="580" y="168" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">16</text>
 <rect x="340" y="191" width="14" height="14" rx="3" fill="#d2a8ff"/>
 <text x="364" y="202" font-size="13" fill="#e6edf3">Pull requests</text>
-<text x="364" y="217" font-size="11" fill="#8b949e">1.1%</text>
-<text x="580" y="202" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">14</text>
+<text x="364" y="217" font-size="11" fill="#8b949e">1.2%</text>
+<text x="580" y="202" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">15</text>
 <rect x="340" y="225" width="14" height="14" rx="3" fill="#ffa657"/>
 <text x="364" y="236" font-size="13" fill="#e6edf3">Code reviews</text>
 <text x="364" y="251" font-size="11" fill="#8b949e">0.0%</text>
@@ -35,23 +35,23 @@
 <text x="580" y="270" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="bold">0</text>
 <text x="620" y="100" font-size="12" fill="#58a6ff">TOP PUBLIC TOPPINGS</text>
 <text x="620" y="128" font-size="12" fill="#e6edf3">magoneai-mcp</text>
-<text x="790" y="128" font-size="12" fill="#8b949e" text-anchor="end">13</text>
+<text x="790" y="128" font-size="12" fill="#8b949e" text-anchor="end">14</text>
 <rect x="620" y="135" width="170" height="6" rx="3" fill="#21262d"/>
 <rect x="620" y="135" width="170" height="6" rx="3" fill="#3fb950"/>
 <text x="620" y="172" font-size="12" fill="#e6edf3">Practice-Practice-Prac</text>
 <text x="790" y="172" font-size="12" fill="#8b949e" text-anchor="end">12</text>
 <rect x="620" y="179" width="170" height="6" rx="3" fill="#21262d"/>
-<rect x="620" y="179" width="157" height="6" rx="3" fill="#3fb950"/>
+<rect x="620" y="179" width="146" height="6" rx="3" fill="#3fb950"/>
 <text x="620" y="216" font-size="12" fill="#e6edf3">Portfolio</text>
 <text x="790" y="216" font-size="12" fill="#8b949e" text-anchor="end">6</text>
 <rect x="620" y="223" width="170" height="6" rx="3" fill="#21262d"/>
-<rect x="620" y="223" width="78" height="6" rx="3" fill="#3fb950"/>
+<rect x="620" y="223" width="73" height="6" rx="3" fill="#3fb950"/>
 <text x="620" y="260" font-size="12" fill="#e6edf3">shushantbk16</text>
 <text x="790" y="260" font-size="12" fill="#8b949e" text-anchor="end">5</text>
 <rect x="620" y="267" width="170" height="6" rx="3" fill="#21262d"/>
-<rect x="620" y="267" width="65" height="6" rx="3" fill="#3fb950"/>
+<rect x="620" y="267" width="61" height="6" rx="3" fill="#3fb950"/>
 <text x="620" y="304" font-size="12" fill="#e6edf3">MLOps</text>
 <text x="790" y="304" font-size="12" fill="#8b949e" text-anchor="end">5</text>
 <rect x="620" y="311" width="170" height="6" rx="3" fill="#21262d"/>
-<rect x="620" y="311" width="65" height="6" rx="3" fill="#3fb950"/>
+<rect x="620" y="311" width="61" height="6" rx="3" fill="#3fb950"/>
 </svg>
